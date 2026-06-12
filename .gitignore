@@ -1,0 +1,13 @@
+
+.DS_Store
+*.local
+# dependencies / build
+dist/
+node_modules/
+npm-debug.log*
+# generated data stays out of git
+data/raw/
+public/data/
+# misc
+logs/
+deploy/dist.zip
