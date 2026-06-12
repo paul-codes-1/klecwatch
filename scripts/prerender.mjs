@@ -111,6 +111,7 @@ ${footerNote}`;
         description: 'Lobbyist compensation, employer expenditures, and bills lobbied before the Kentucky General Assembly, aggregated from Kentucky Legislative Ethics Commission public reports.',
         url: BASE,
         isAccessibleForFree: true,
+        license: `${BASE}/about`,
         creator: { '@type': 'Organization', name: 'The Lexington Times', url: 'https://lexingtonky.news' },
         distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${BASE}/data/years.json` }],
         temporalCoverage: '2015/2026',
